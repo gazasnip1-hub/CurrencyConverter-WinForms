@@ -43,7 +43,7 @@ public sealed class MainForm : Form
         menu.Controls[0].Tag = "toggle";
         AddNav(menu, "الرئيسية", ShowHome);
         AddNav(menu, "أسعار العملات", ShowRates);
-        AddNav(menu, "تحويل العملات", ShowConverter);
+        AddNav(menu, "تحويل العملات", () => ShowConverter());
         AddNav(menu, "المفضلة", ShowFavorites);
         AddNav(menu, "التحليل التاريخي", ShowAnalysis);
         AddNav(menu, "تسجيل الخروج", () => { _favorites.Clear(); Close(); });
